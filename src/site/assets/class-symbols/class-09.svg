@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="title-09 desc-09">
+  <title id="title-09">Class 9: Signal transfer test</title>
+  <desc id="desc-09">A signal convention is tested with the original receiver and then a new receiver. Separate result boxes distinguish transfer before feedback from learning after feedback.</desc>
+  <rect x="1" y="1" width="718" height="318" fill="#f7f5ef" stroke="#d0cdc6" stroke-width="2"/>
+  <text x="28" y="30" font-family="Courier New,monospace" font-size="14" letter-spacing="2" fill="#57534d">NEURALESE / FIELD STUDY</text>
+  <text x="684" y="30" text-anchor="end" font-family="Courier New,monospace" font-size="14" letter-spacing="2" fill="#57534d">09 / 12</text>
+  <rect x="38" y="65" width="205" height="145" fill="#f7f5ef" stroke="#1a1a1a" stroke-width="3"/><rect x="477" y="65" width="205" height="145" fill="#f7f5ef" stroke="#1a1a1a" stroke-width="3"/><text x="140" y="101" text-anchor="middle">KNOWN PAIR</text><text x="140" y="151" text-anchor="middle">sender → receiver A</text><text x="140" y="184" text-anchor="middle">baseline</text><text x="579" y="101" text-anchor="middle">NEW PARTNER</text><text x="579" y="151" text-anchor="middle">same signal → receiver B</text><text x="579" y="184" text-anchor="middle">test before feedback</text><path d="M245 120h225" stroke="#1a1a1a" stroke-width="4"/><path d="M470 120l-17-11v22z" fill="#1a1a1a"/><path d="M579 221v48H140v-11" fill="none" stroke="#8a5b3d" stroke-width="3"/><text x="360" y="259" text-anchor="middle">then test learning with feedback</text>
+  <path d="M28 294H692" stroke="#d0cdc6" stroke-width="1"/>
+  <circle cx="672" cy="306" r="5" fill="#8a5b3d"/>
+ </svg>

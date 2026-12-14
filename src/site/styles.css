@@ -535,3 +535,83 @@ code, pre { font-family: "Courier Prime", "Courier New", monospace; }
 @media (prefers-reduced-motion: reduce) {
   .button-link, button, .bookmarklet, .action-link { transition: none; }
 }
+
+
+/* Neuralese Garden Studio workshop directory */
+.class-workshop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1px;
+  padding: 1px;
+  margin: 1.5rem 0;
+  list-style: none;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+.class-workshop-card { min-width: 0; background: var(--card-bg); }
+.class-card-link {
+  display: grid;
+  height: 100%;
+  color: var(--ink);
+  text-decoration: none;
+}
+.class-card-link:focus-visible { outline-offset: -4px; }
+.class-card-link:hover .class-card-cta,
+.class-card-link:focus-visible .class-card-cta { text-decoration-thickness: .18em; }
+.class-card-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 720 / 320;
+  object-fit: cover;
+  border-bottom: 1px solid var(--line);
+}
+.class-card-content { display: grid; align-content: start; gap: .65rem; padding: 1rem; }
+.class-card-meta {
+  color: var(--muted);
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: .78rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.class-card-title { font-size: 1.2rem; font-weight: 700; line-height: 1.3; }
+.class-card-description { font-size: .98rem; }
+.class-card-cta { margin-top: .4rem; font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
+
+.class-workshop { max-width: 52rem; }
+.class-workshop h1 { margin-bottom: .75rem; }
+.class-workshop .tagline { margin-bottom: 1.5rem; }
+.workshop-visual {
+  margin: 1.5rem 0;
+  border: 1px solid var(--line);
+  background: var(--card-bg);
+}
+.workshop-visual img { width: 100%; height: auto; }
+.workshop-visual figcaption { padding: .85rem 1rem; border-top: 1px solid var(--line); color: var(--muted); }
+.workshop-purpose { border-left: 4px solid var(--ink); }
+.class-plan-content { margin: 1.5rem 0; }
+.class-plan-content .class-symbol-key { margin-top: 0; }
+.class-plan-content > ol { padding-left: 1.5rem; }
+.class-plan-content > ol li { margin-bottom: .75rem; }
+.workshop-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line);
+  padding-top: 1rem;
+}
+.workshop-pagination > a:not(.button-link) { font-weight: 700; }
+.class-workshop-footer {
+  max-width: 52rem;
+  margin: 2rem auto 0;
+  padding: 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: .85rem;
+}
+@media (max-width: 38rem) {
+  .workshop-pagination .button-link { flex: 1 1 100%; text-align: center; }
+}

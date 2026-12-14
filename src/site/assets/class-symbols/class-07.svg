@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="title-07 desc-07">
+  <title id="title-07">Class 7: Inspectable communicating pair</title>
+  <desc id="desc-07">Two agents exchange a message through a visible lookup table. An update mark records the rule that changed after feedback.</desc>
+  <rect x="1" y="1" width="718" height="318" fill="#f7f5ef" stroke="#d0cdc6" stroke-width="2"/>
+  <text x="28" y="30" font-family="Courier New,monospace" font-size="14" letter-spacing="2" fill="#57534d">NEURALESE / FIELD STUDY</text>
+  <text x="684" y="30" text-anchor="end" font-family="Courier New,monospace" font-size="14" letter-spacing="2" fill="#57534d">07 / 12</text>
+  <circle cx="120" cy="90" r="40" fill="#efece2" stroke="#1a1a1a" stroke-width="3"/><text x="120" y="96" text-anchor="middle">AGENT A</text><circle cx="600" cy="90" r="40" fill="#efece2" stroke="#1a1a1a" stroke-width="3"/><text x="600" y="96" text-anchor="middle">AGENT B</text><path d="M164 90H546" stroke="#1a1a1a" stroke-width="4"/><path d="M546 90l-16-10v20z" fill="#1a1a1a"/><rect x="248" y="42" width="186" height="40" fill="#8a5b3d" stroke="#1a1a1a" stroke-width="2"/><text x="341" y="68" text-anchor="middle" fill="#fff">signal token</text><rect x="200" y="144" width="320" height="125" fill="#f7f5ef" stroke="#1a1a1a" stroke-width="3"/><text x="223" y="177">LOOKUP TABLE</text><path d="M220 190h280M220 223h280" stroke="#d0cdc6" stroke-width="2"/><text x="224" y="216">state → token → action</text><text x="224" y="253">feedback updates one rule</text>
+  <path d="M28 294H692" stroke="#d0cdc6" stroke-width="1"/>
+  <circle cx="672" cy="306" r="5" fill="#8a5b3d"/>
+ </svg>

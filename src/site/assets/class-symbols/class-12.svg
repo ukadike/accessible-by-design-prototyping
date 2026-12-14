@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="title-12 desc-12">
+  <title id="title-12">Class 12: Evidence-bounded share</title>
+  <desc id="desc-12">An observation, supporting trace, and stated limit pass through an editor’s review before a public claim is shared. A separate box names what the evidence does not establish.</desc>
+  <rect x="1" y="1" width="718" height="318" fill="#f7f5ef" stroke="#d0cdc6" stroke-width="2"/>
+  <text x="28" y="30" font-family="Courier New,monospace" font-size="14" letter-spacing="2" fill="#57534d">NEURALESE / FIELD STUDY</text>
+  <text x="684" y="30" text-anchor="end" font-family="Courier New,monospace" font-size="14" letter-spacing="2" fill="#57534d">12 / 12</text>
+  <rect x="30" y="68" width="155" height="142" fill="#f7f5ef" stroke="#1a1a1a" stroke-width="3"/><text x="107" y="109" text-anchor="middle">OBSERVE</text><text x="107" y="148" text-anchor="middle">record</text><text x="107" y="180" text-anchor="middle">trace</text><path d="M187 138h49" stroke="#1a1a1a" stroke-width="3"/><path d="M236 138l-15-10v20z" fill="#1a1a1a"/><rect x="240" y="68" width="171" height="142" fill="#efece2" stroke="#8a5b3d" stroke-width="3"/><text x="325" y="109" text-anchor="middle">REVIEW</text><text x="325" y="148" text-anchor="middle">access · source</text><text x="325" y="180" text-anchor="middle">limits</text><path d="M413 138h49" stroke="#1a1a1a" stroke-width="3"/><path d="M462 138l-15-10v20z" fill="#1a1a1a"/><rect x="466" y="68" width="222" height="142" fill="#f7f5ef" stroke="#1a1a1a" stroke-width="3"/><text x="577" y="109" text-anchor="middle">PUBLIC CLAIM</text><text x="577" y="148" text-anchor="middle">what the evidence shows</text><text x="577" y="180" text-anchor="middle">+ what it does not show</text><text x="34" y="260">share with transcript · alt text · source trail</text>
+  <path d="M28 294H692" stroke="#d0cdc6" stroke-width="1"/>
+  <circle cx="672" cy="306" r="5" fill="#596b52"/>
+ </svg>

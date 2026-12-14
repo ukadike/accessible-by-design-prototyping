@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="title-10 desc-10">
+  <title id="title-10">Class 10: Signal visualization</title>
+  <desc id="desc-10">A vector trace is plotted on labeled axes. A shaded band and question mark show uncertainty, with a note that coordinates are not assigned unsupported human meanings.</desc>
+  <rect x="1" y="1" width="718" height="318" fill="#f7f5ef" stroke="#d0cdc6" stroke-width="2"/>
+  <text x="28" y="30" font-family="Courier New,monospace" font-size="14" letter-spacing="2" fill="#57534d">NEURALESE / FIELD STUDY</text>
+  <text x="684" y="30" text-anchor="end" font-family="Courier New,monospace" font-size="14" letter-spacing="2" fill="#57534d">10 / 12</text>
+  <path d="M92 252V58M92 252H410" stroke="#1a1a1a" stroke-width="3"/><text x="66" y="66">v₂</text><text x="397" y="282">v₁</text><path d="M130 214C175 193 193 127 237 151S299 190 367 92L367 142C305 224 276 204 233 179S178 220 130 238z" fill="#596b52" fill-opacity=".22"/><path d="M130 225C175 207 193 143 237 165S299 207 367 111" fill="none" stroke="#596b52" stroke-width="5"/><circle cx="237" cy="165" r="8" fill="#8a5b3d" stroke="#1a1a1a" stroke-width="2"/><rect x="453" y="70" width="218" height="145" fill="#f7f5ef" stroke="#1a1a1a" stroke-width="2"/><text x="475" y="105">VALUES + CONTEXT</text><text x="475" y="142">trace is observable</text><text x="475" y="177">meaning is a question</text><text x="475" y="205">?  uncertainty stays visible</text>
+  <path d="M28 294H692" stroke="#d0cdc6" stroke-width="1"/>
+  <circle cx="672" cy="306" r="5" fill="#596b52"/>
+ </svg>

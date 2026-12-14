@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="title-04 desc-04">
+  <title id="title-04">Class 4: Sender and receiver</title>
+  <desc id="desc-04">A sender sends a marked signal to a receiver, whose action is observed. A return arrow carries feedback to the sender for another round.</desc>
+  <rect x="1" y="1" width="718" height="318" fill="#f7f5ef" stroke="#d0cdc6" stroke-width="2"/>
+  <text x="28" y="30" font-family="Courier New,monospace" font-size="14" letter-spacing="2" fill="#57534d">NEURALESE / FIELD STUDY</text>
+  <text x="684" y="30" text-anchor="end" font-family="Courier New,monospace" font-size="14" letter-spacing="2" fill="#57534d">04 / 12</text>
+  <circle cx="108" cy="125" r="48" fill="#efece2" stroke="#1a1a1a" stroke-width="3"/><circle cx="600" cy="125" r="48" fill="#efece2" stroke="#1a1a1a" stroke-width="3"/><text x="108" y="130" text-anchor="middle">SEND</text><text x="600" y="130" text-anchor="middle">RECEIVE</text><path d="M157 108H530" stroke="#1a1a1a" stroke-width="4"/><path d="M530 108l-17-11v22z" fill="#1a1a1a"/><path d="M300 89l22 20-22 20-22-20z" fill="#8a5b3d" stroke="#1a1a1a" stroke-width="2"/><text x="300" y="174" text-anchor="middle">MESSAGE</text><path d="M588 174C540 258 180 258 112 178" fill="none" stroke="#8a5b3d" stroke-width="4"/><path d="M112 178l18 4-13 13z" fill="#8a5b3d"/><text x="350" y="257" text-anchor="middle">feedback · next trial</text>
+  <path d="M28 294H692" stroke="#d0cdc6" stroke-width="1"/>
+  <circle cx="672" cy="306" r="5" fill="#8a5b3d"/>
+ </svg>

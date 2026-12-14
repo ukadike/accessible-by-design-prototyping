@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="title-11 desc-11">
+  <title id="title-11">Class 11: Accessible by Design audit</title>
+  <desc id="desc-11">Four labeled access routes—text, keyboard, tactile, and screen reader—lead to a human review checkpoint. The symbol and color choices are never the only carriers of meaning.</desc>
+  <rect x="1" y="1" width="718" height="318" fill="#f7f5ef" stroke="#d0cdc6" stroke-width="2"/>
+  <text x="28" y="30" font-family="Courier New,monospace" font-size="14" letter-spacing="2" fill="#57534d">NEURALESE / FIELD STUDY</text>
+  <text x="684" y="30" text-anchor="end" font-family="Courier New,monospace" font-size="14" letter-spacing="2" fill="#57534d">11 / 12</text>
+  <rect x="34" y="55" width="270" height="215" fill="#f7f5ef" stroke="#1a1a1a" stroke-width="3"/><text x="58" y="91">ACCESS ROUTES</text><path d="M60 121h208M60 159h208M60 197h208M60 235h208" stroke="#d0cdc6" stroke-width="2"/><text x="64" y="147">TEXT / CAPTION</text><text x="64" y="185">KEYBOARD / SWITCH</text><text x="64" y="223">TACTILE / AUDIO</text><text x="64" y="261">SCREEN READER</text><path d="M304 163h88" stroke="#1a1a1a" stroke-width="4"/><path d="M392 163l-17-11v22z" fill="#1a1a1a"/><circle cx="500" cy="163" r="69" fill="#efece2" stroke="#8a5b3d" stroke-width="5"/><path d="M469 164l20 21 42-48" fill="none" stroke="#1a1a1a" stroke-width="7"/><text x="500" y="260" text-anchor="middle">HUMAN REVIEW</text>
+  <path d="M28 294H692" stroke="#d0cdc6" stroke-width="1"/>
+  <circle cx="672" cy="306" r="5" fill="#8a5b3d"/>
+ </svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="title-06 desc-06">
+  <title id="title-06">Class 6: Transparent p5 prototype</title>
+  <desc id="desc-06">A p5-style canvas sits beside a plain-text state record. A code rule changes one garden state and records the receiver action in both views.</desc>
+  <rect x="1" y="1" width="718" height="318" fill="#f7f5ef" stroke="#d0cdc6" stroke-width="2"/>
+  <text x="28" y="30" font-family="Courier New,monospace" font-size="14" letter-spacing="2" fill="#57534d">NEURALESE / FIELD STUDY</text>
+  <text x="684" y="30" text-anchor="end" font-family="Courier New,monospace" font-size="14" letter-spacing="2" fill="#57534d">06 / 12</text>
+  <rect x="34" y="50" width="313" height="210" fill="#efece2" stroke="#1a1a1a" stroke-width="3"/><path d="M34 88h313" stroke="#1a1a1a" stroke-width="3"/><circle cx="57" cy="69" r="6" fill="#8a5b3d"/><circle cx="78" cy="69" r="6" fill="#596b52"/><path d="M89 214h201M120 214v-58h55v58M208 214v-92h48v92" fill="none" stroke="#1a1a1a" stroke-width="3"/><path d="M132 148q18-28 34 0" fill="none" stroke="#596b52" stroke-width="6"/><rect x="390" y="50" width="288" height="210" fill="#f7f5ef" stroke="#1a1a1a" stroke-width="3"/><text x="414" y="88">TEXT RECORD</text><text x="414" y="127">state: dry</text><text x="414" y="163">signal: WATER</text><text x="414" y="199">action: offer water</text><path d="M347 156h43" stroke="#8a5b3d" stroke-width="4"/><path d="M390 156l-15-10v20z" fill="#8a5b3d"/><text x="34" y="294">CANVAS</text><text x="390" y="294">SAME INFORMATION / TEXT</text>
+  <path d="M28 294H692" stroke="#d0cdc6" stroke-width="1"/>
+  <circle cx="672" cy="306" r="5" fill="#596b52"/>
+ </svg>

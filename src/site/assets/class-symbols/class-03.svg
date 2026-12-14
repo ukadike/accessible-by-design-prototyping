@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="title-03 desc-03">
+  <title id="title-03">Class 3: Diagram with a key</title>
+  <desc id="desc-03">A small garden map uses labeled paths, a symbol for water, and a separate key. A question mark marks the place where another reader might interpret the map differently.</desc>
+  <rect x="1" y="1" width="718" height="318" fill="#f7f5ef" stroke="#d0cdc6" stroke-width="2"/>
+  <text x="28" y="30" font-family="Courier New,monospace" font-size="14" letter-spacing="2" fill="#57534d">NEURALESE / FIELD STUDY</text>
+  <text x="684" y="30" text-anchor="end" font-family="Courier New,monospace" font-size="14" letter-spacing="2" fill="#57534d">03 / 12</text>
+  <rect x="36" y="54" width="350" height="210" fill="#efece2" stroke="#1a1a1a" stroke-width="3"/><path d="M60 214H345M60 214V78" stroke="#d0cdc6" stroke-width="12"/><path d="M89 181C148 170 141 105 220 118S300 194 343 93" fill="none" stroke="#596b52" stroke-width="7"/><path d="M155 140q18-28 36 0t36 0" fill="none" stroke="#1a1a1a" stroke-width="4"/><circle cx="310" cy="172" r="18" fill="#efece2" stroke="#1a1a1a" stroke-width="3"/><text x="302" y="178">?</text><rect x="423" y="70" width="235" height="165" fill="#f7f5ef" stroke="#1a1a1a" stroke-width="2"/><text x="445" y="105">KEY</text><path d="M446 131h50" stroke="#596b52" stroke-width="7"/><text x="510" y="136">water path</text><path d="M447 169h48" stroke="#d0cdc6" stroke-width="10"/><text x="510" y="174">garden path</text><text x="445" y="210">test with a new reader</text>
+  <path d="M28 294H692" stroke="#d0cdc6" stroke-width="1"/>
+  <circle cx="672" cy="306" r="5" fill="#596b52"/>
+ </svg>
