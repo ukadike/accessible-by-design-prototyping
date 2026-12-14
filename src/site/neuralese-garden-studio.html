@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The UMADA Garden Lab | Accessible by Design</title>
+  <meta name="description" content="A 12-week accessible vibe coding studio investigating agent communication through the UMADA Garden, P.O.U.R., and Accessible by Design.">
+  <link rel="stylesheet" href="./styles.css">
+  <style>
+    .studio-week { border-left: 5px solid var(--line); padding: 1rem 1.25rem; margin: 1rem 0; background: var(--card-bg); border-radius: 0 10px 10px 0; }
+    .studio-week h3 { margin-top: 0; }
+    .studio-week p { margin: .5rem 0; }
+    .studio-note { border: 2px solid var(--line); border-radius: 10px; padding: 1rem 1.25rem; margin: 1.5rem 0; }
+    .eyebrow { font-size: .9rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+    .loop { font-weight: 700; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="./index.html">Accessible by Design</a></li>
+        <li><a href="./access-agent-consent.html#umada-narrative">UMADA Garden</a></li>
+        <li><a href="./neuralese-garden-studio.html" aria-current="page">12-week studio</a></li>
+        <li><a href="https://ukadike.github.io/omoluabi/neuralese/teach/">Omoluabi research guide</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow">Accessible by Design · UMADA · Omoluabi</p>
+      <h1 id="hero-title">The UMADA Garden Lab</h1>
+      <p class="tagline">A 12-week vibe coding studio for decoding agent-to-agent communication through an accessible garden.</p>
+      <p>Students investigate how a sender communicates a garden condition to a receiver, how a receiver learns to act on a signal, and whether that signal can travel to a new partner or situation. The garden is our shared design space; accessibility is how we decide whether its meanings and interactions can be perceived, used, understood, and carried across systems.</p>
+      <div class="cta-row">
+        <a class="button-link" href="./access-agent-consent.html#garden-instructions">Enter the UMADA Garden playground</a>
+        <a class="button-link" href="https://ukadike.github.io/omoluabi/neuralese/teach/">Open the Omoluabi research guide</a>
+      </div>
+      <p class="reassurance">Beginner-friendly · No coding experience required · One 90-minute studio each week · Paper and observation paths included</p>
+    </section>
+
+    <section class="tool-card" aria-labelledby="question-title">
+      <h2 id="question-title">The question we are decoding</h2>
+      <p><strong>What can we infer about a signal by observing what one agent sends, what another receives, and how the receiver’s behavior changes?</strong></p>
+      <p>Students build a small p5.js garden simulation with an AI coding partner. A sender might receive a designed garden state—such as “water needed”—and send a discrete symbol or numerical vector. A receiver then chooses from stated actions. Students inspect the message, change one condition, and record what happens.</p>
+      <p class="studio-note"><strong>Evidence boundary:</strong> the classroom agents are a transparent teaching model. They do not decode plants, the fictional Nago sign system, ChatGPT’s hidden states, or a universal AI language. If a later version uses a real sensor, it labels the reading and its limits separately from simulated or story-authored data.</p>
+    </section>
+
+    <section class="tool-card" aria-labelledby="garden-title">
+      <h2 id="garden-title">Why the garden belongs in this studio</h2>
+      <p>In UMADA, the garden is a place made by children and adults with different bodies, capacities, and ways of sensing. It is not a backdrop or a puzzle about disability. The children remain people and authors of their world. Participants choose how to take part: build, use a control, observe, sketch, describe, discuss, or pause.</p>
+      <p>The UMADA playground already invites participants to add a garden object, state what it should do, choose an input, describe it, set movement deliberately, and test an access rule. This studio extends that practice into a longer investigation of signals and agent communication.</p>
+      <p>UMADA’s Nago markers for Water, Safe, Help, and Rest are fictional signs in the story-world, with provided meanings and tactile descriptions. They are not real-world sign languages and are not presented as Neuralese.</p>
+      <p><a href="./access-agent-consent.html#garden-instructions">Read the Garden instructions</a> · <a href="./access-agent-consent.html#garden-print-sheet">Open the Garden Schema Card</a></p>
+    </section>
+
+    <section class="tool-card" aria-labelledby="pour-title">
+      <h2 id="pour-title">Accessible by Design: make access part of the prototype</h2>
+      <p>Use P.O.U.R. alongside the storytelling questions <em>who, what, when, where, and how</em>. These prompts help each team describe an object’s purpose and access promise before adding code.</p>
+      <ul>
+        <li><strong>Perceivable — What is happening?</strong> Do not rely on color, sound, motion, or a visual mark alone. Pair signals with text, shape, pattern, tactile or audio alternatives where useful.</li>
+        <li><strong>Operable — How can someone take part?</strong> Support keyboard and other chosen inputs. Make movement optional, approved before it begins, and easy to pause or stop. Observation, paper, and discussion count as participation.</li>
+        <li><strong>Understandable — Who is this for, and what is it for?</strong> Give each garden object a name, purpose, clear access rule, and predictable instructions. Explain what a signal does in this specific experiment.</li>
+        <li><strong>Robust — Where will the meaning still work?</strong> Use semantic page structure, labels, text alternatives, and a structured schema so the information can be reviewed with assistive technology and across devices.</li>
+      </ul>
+      <p>Accessibility is not a finishing pass. Each feature is designed with an access promise, tried by people using different modes, and revised when the promise fails.</p>
+    </section>
+
+    <section class="tool-card" aria-labelledby="schema-title">
+      <h2 id="schema-title">The Garden Schema Card travels with every object</h2>
+      <p>Students create and revise a card as they build. It connects garden design to decoding: the card records what a signal is intended to communicate, how someone can perceive it, and what test could challenge the interpretation.</p>
+      <ol>
+        <li><strong>Object name and purpose:</strong> What are you adding, and what is it for?</li>
+        <li><strong>Access rule:</strong> What must the object do—or avoid doing?</li>
+        <li><strong>Text alternative:</strong> What should a person know if they cannot see it?</li>
+        <li><strong>Input and control:</strong> How can someone use it? Can they pause, stop, or choose another way?</li>
+        <li><strong>Motion and permission:</strong> Does it move? When does movement begin, and how can it stop?</li>
+        <li><strong>Signal record:</strong> What did the sender send, what did the receiver do, and what changed in the test?</li>
+        <li><strong>Test and revision:</strong> What did you try? What remains uncertain? What will you change?</li>
+        <li><strong>Participation choice:</strong> Keyboard, mouse/touch, observe, sketch, discuss, or another choice.</li>
+      </ol>
+      <p class="loop">NOTICE → MAKE → DESCRIBE → TEST → TAKE IT WITH YOU</p>
+    </section>
+
+    <section class="tool-card" aria-labelledby="weeks-title">
+      <h2 id="weeks-title">The 12-week classroom</h2>
+      <p>Each week adds one research move and one feature to the Garden Lab. The class can use the interactive UMADA Garden, a paper garden map, or both.</p>
+
+      <article class="studio-week"><h3>Week 1 · Notice the garden system</h3><p><strong>Investigate:</strong> What counts as a message, and who or what sends and receives it?</p><p><strong>Make:</strong> Map garden objects, participants, signals, channels, tasks, and choices. Mark what is fictional, simulated, or observed.</p><p><strong>Access check:</strong> Can a participant understand the map without seeing its colors or using a pointer?</p><p><strong>Take away:</strong> A system map and shared glossary.</p></article>
+
+      <article class="studio-week"><h3>Week 2 · Make an object with an access promise</h3><p><strong>Investigate:</strong> What should one garden object communicate or help someone do?</p><p><strong>Make:</strong> Choose a plant, path, bench, water source, sign, shade, or another object. Complete the Garden Schema Card before coding.</p><p><strong>Access check:</strong> Apply P.O.U.R. and ask who, what, when, where, and how.</p><p><strong>Take away:</strong> One object specification and a testable access rule.</p></article>
+
+      <article class="studio-week"><h3>Week 3 · Encode the garden in a diagram</h3><p><strong>Investigate:</strong> What can position, pattern, labels, symbols, or a key communicate?</p><p><strong>Make:</strong> Draw a garden map that sends a simple message, such as “the water station is near the shaded path.” Ask a new reader to interpret it, then revise the legend.</p><p><strong>Access check:</strong> Add a text description and a non-color distinction.</p><p><strong>Take away:</strong> A diagram, its legend, and a record of ambiguity.</p></article>
+
+      <article class="studio-week"><h3>Week 4 · Play sender and receiver</h3><p><strong>Investigate:</strong> When does a signal change a receiver’s choice?</p><p><strong>Make:</strong> Use garden objects as the options in a human sender–receiver game. Log the target, signal, receiver choice, feedback, and result.</p><p><strong>Access check:</strong> Allow participants to send and respond by card, speech, AAC, keyboard, or a partner-assisted action.</p><p><strong>Take away:</strong> A trial log that separates what happened from what students think it means.</p></article>
+
+      <article class="studio-week"><h3>Week 5 · Read the Neuralese research</h3><p><strong>Investigate:</strong> How do research studies distinguish explicit protocols, learned discrete signals, latent messages, and internal representations?</p><p><strong>Make:</strong> Annotate a primary paper for task, sender, receiver, message format, training, objective, evaluation, and limits. Compare a discrete-signal study with a latent-space study.</p><p><strong>Access check:</strong> Make a plain-language evidence card and a text-described diagram.</p><p><strong>Take away:</strong> A study card linked to the Omoluabi research guide.</p></article>
+
+      <article class="studio-week"><h3>Week 6 · Vibe-code a transparent garden</h3><p><strong>Investigate:</strong> What must the prototype show so people can inspect its rules?</p><p><strong>Make:</strong> Start a p5.js garden canvas and an equivalent object list. Prompt an AI coding partner for one small feature; read, run, and annotate the result.</p><p><strong>Access check:</strong> Keep important information outside the canvas too. Provide keyboard or paper participation and a text equivalent.</p><p><strong>Take away:</strong> A small runnable prototype and a change log.</p></article>
+
+      <article class="studio-week"><h3>Week 7 · Build a toy communicating pair</h3><p><strong>Investigate:</strong> Can two simple programs learn a task-specific convention from feedback?</p><p><strong>Make:</strong> Add a transparent sender and receiver. Begin with a visible lookup table that updates after reward or error. An optional extension compares a small neural network.</p><p><strong>Access check:</strong> Show the message and update rule as text; let people step through one round at a time.</p><p><strong>Take away:</strong> A replayable learning trace with the model boundary stated.</p></article>
+
+      <article class="studio-week"><h3>Week 8 · Test reusable signal parts</h3><p><strong>Investigate:</strong> Does a signal track a garden feature, or did the pair memorize a shortcut?</p><p><strong>Make:</strong> Vary shade, water, path, or plant features. Hold out combinations during practice, then test whether the receiver handles them.</p><p><strong>Access check:</strong> Check whether the legend, prompt, and status remain understandable when one sensory channel is removed.</p><p><strong>Take away:</strong> A compositionality hypothesis and held-out results.</p></article>
+
+      <article class="studio-week"><h3>Week 9 · Ask whether the code travels</h3><p><strong>Investigate:</strong> Can a new receiver use a signal immediately, or only after it learns the convention?</p><p><strong>Make:</strong> Replace the receiver, change the garden layout, and compare performance before and after feedback.</p><p><strong>Access check:</strong> Ensure the transfer test does not depend on speed, color recognition, or a single input mode.</p><p><strong>Take away:</strong> A transfer matrix separating new examples, new partner, and new task.</p></article>
+
+      <article class="studio-week"><h3>Week 10 · Visualize the signal and its context</h3><p><strong>Investigate:</strong> What can a diagram reveal about a vector, and what does it leave unknown?</p><p><strong>Make:</strong> Build a p5 signal viewer with a labeled garden state, message, receiver response, trial history, and uncertainty. Display numerical values without assigning unsupported human meanings to coordinates.</p><p><strong>Access check:</strong> Provide text data, labeled axes, keyboard controls, and pause/step/replay controls.</p><p><strong>Take away:</strong> A signal-audit visualization with a careful caption.</p></article>
+
+      <article class="studio-week"><h3>Week 11 · Audit through Accessible by Design</h3><p><strong>Investigate:</strong> Can people perceive, operate, understand, and inspect the prototype in different ways?</p><p><strong>Make:</strong> Use the Accessible by Design p5 / Creative Coding Check, then conduct human review of meaning, alt text, keyboard flow, motion, plain language, and screen-reader access.</p><p><strong>Access check:</strong> Record barriers reported by participants and revise the prototype. Automated checks are a starting point, not a human review.</p><p><strong>Take away:</strong> An accessibility issue log and a revised Schema Card.</p></article>
+
+      <article class="studio-week"><h3>Week 12 · Share the garden, bound the claim</h3><p><strong>Investigate:</strong> What did the experiment show, and what would another test need to establish?</p><p><strong>Make:</strong> Present the garden prototype, one supported claim, one failure or uncertainty, and the next test. Distinguish fictional Nago signs, student-authored diagrams, toy-agent signals, and research on real systems.</p><p><strong>Access check:</strong> Offer an accessible project page, a live or recorded walkthrough with captions/transcript, and a nonvisual description of the data.</p><p><strong>Take away:</strong> A public demo, final Garden Schema Card, and evidence-bounded conclusion.</p></article>
+    </section>
+
+    <section class="tool-card" aria-labelledby="vibe-title">
+      <h2 id="vibe-title">The weekly vibe-coding practice</h2>
+      <ol>
+        <li><strong>Notice:</strong> Name one garden question and one observable behavior the prototype should show.</li>
+        <li><strong>Ask:</strong> Prompt for one small code change and ask the AI partner to explain what it plans to edit.</li>
+        <li><strong>Inspect:</strong> Read the changed function or data field. Ask for unfamiliar code to be explained before accepting it.</li>
+        <li><strong>Try:</strong> Run the expected case, a boundary case, and a case meant to break the feature. Compare with the prediction.</li>
+        <li><strong>Describe and test for access:</strong> Check with the Schema Card, P.O.U.R., and another participation mode.</li>
+        <li><strong>Take it with you:</strong> Log the prompt, change, result, uncertainty, and next revision. AI-generated code is a proposal; observed behavior is the evidence.</li>
+      </ol>
+      <p>Students can work with an AI coding partner, a human partner, paper, or observation. No camera, personal disclosure, or simulated disability is required. Motion stays optional and stoppable.</p>
+    </section>
+
+    <section class="tool-card" aria-labelledby="links-title">
+      <h2 id="links-title">Part of a connected studio</h2>
+      <ul>
+        <li><a href="./index.html">Accessible by Design</a> provides the P.O.U.R. and meaning-first prototyping practice.</li>
+        <li><a href="./access-agent-consent.html#umada-narrative">UMADA’s Garden playground</a> provides the story-world and the garden-making activity.</li>
+        <li><a href="https://ukadike.github.io/omoluabi/neuralese/teach/">The Omoluabi Neuralese guide</a> provides the research distinctions, sender–receiver experiments, and primary research reading list.</li>
+        <li><a href="./p5-check.html">The p5 / Creative Coding Check</a> helps surface common accessibility patterns for human review.</li>
+      </ul>
+      <p>These projects keep their identities while sharing one classroom: decode the signal, make its purpose visible, test who can use it, and document what the evidence supports.</p>
+    </section>
+  </main>
+  <footer><p>Accessible by Design · UMADA Garden Lab · Adekemi Sijuwade-Ukadike</p></footer>
+</body>
+</html>
