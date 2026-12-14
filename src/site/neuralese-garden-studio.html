@@ -137,6 +137,63 @@
       <article class="studio-week"><h3>Week 12 · Share the garden, bound the claim</h3><p><strong>Investigate:</strong> What did the experiment show, and what would another test need to establish?</p><p><strong>Make:</strong> Present the garden prototype, one supported claim, one failure or uncertainty, and the next test. Distinguish fictional Nago signs, student-authored diagrams, toy-agent signals, and research on real systems.</p><p><strong>Access check:</strong> Offer an accessible project page, a live or recorded walkthrough with captions/transcript, and a nonvisual description of the data.</p><p><strong>Take away:</strong> A public demo, final Garden Schema Card, and evidence-bounded conclusion.</p></article>
     </section>
 
+    <section class="tool-card" aria-labelledby="agent-circuit-title">
+      <h2 id="agent-circuit-title">The Neuralese agent circuit</h2>
+      <p>Each class can supply a small, explicit challenge card: the garden state, sender’s task, signal format, intended meaning, and what the receiver is allowed to know. Agents read that class record; the class-by-class experiments below show what happens as the challenge changes.</p>
+
+      <h3>Try the first sender–receiver circuit</h3>
+      <p>This transparent prototype uses a visible rule so learners can inspect every step. Choose a garden state and decide whether the receiver has the shared key. Then run the trial.</p>
+      <div class="studio-note">
+        <label for="garden-state"><strong>Garden state shown to the sender</strong></label>
+        <select id="garden-state">
+          <option value="dry">The garden plot is dry</option>
+          <option value="moist">The garden plot has enough water</option>
+        </select>
+        <p><label><input id="receiver-has-key" type="checkbox" checked> The receiver has the shared signal key</label></p>
+        <button type="button" id="run-agent-circuit">Run one signal trial</button>
+      </div>
+      <ol id="agent-circuit-trace" aria-label="Agent circuit trace">
+        <li>Choose the garden state and run a trial to see the sender, message, receiver, and accessible reading.</li>
+      </ol>
+      <p id="agent-circuit-status" role="status" aria-live="polite" aria-atomic="true">The circuit is ready. Its trace will appear here in text.</p>
+      <details>
+        <summary>Open the exact class record the agents read</summary>
+        <pre><code>{
+  "class": "Week 4 — Play sender and receiver",
+  "task": "Respond appropriately to the garden state",
+  "sender_input": "garden state",
+  "message_format": "discrete symbol",
+  "signal_key": {
+    "N1": "offer water",
+    "N2": "leave the plot as it is"
+  },
+  "receiver_input": "signal symbol, plus the key only when the experiment allows it",
+  "access_channel": "semantic text trace available to screen readers",
+  "evidence_rule": "A correct response in this toy trial shows use of this stated convention; it does not show that an AI independently invented it."
+}</code></pre>
+      </details>
+      <p><strong>About the screen-reader role:</strong> a screen reader is assistive technology, not usually an AI agent. Here it is a first-class reader in the circuit: it receives the same semantic text trace that a screen reader can speak or present through braille. The human participant can follow the signal without needing to interpret color, animation, or a visual diagram. We can later add a separate AI reader that is restricted to that accessible text and compare its interpretation with a human’s.</p>
+      <p><strong>Prototype boundary:</strong> this first interaction runs transparent local rules in the browser; it does not call an external AI model. A true live-model circuit can use separate sender, receiver, and checker agents with a secured server connection and a recorded trace. The OpenAI Agents SDK supports agent handoffs and workflow tracing for that next stage. <a href="https://openai.github.io/openai-agents-python/">Read the SDK overview</a>.</p>
+
+      <details>
+        <summary>How the agent challenge grows through all 12 classes</summary>
+        <ol>
+          <li><strong>Class 1:</strong> Read a garden system map and label story-authored, observed, and simulated information.</li>
+          <li><strong>Class 2:</strong> Read an object’s purpose and access promise; identify what a successful test would show.</li>
+          <li><strong>Class 3:</strong> Encode a garden fact in a diagram, then let a receiver describe what it can decode.</li>
+          <li><strong>Class 4:</strong> Pass a signal from sender to receiver and compare the response with the target.</li>
+          <li><strong>Class 5:</strong> Read a research card and distinguish an explicit protocol, a learned signal, and a latent representation.</li>
+          <li><strong>Class 6:</strong> Read the p5 garden state and its text equivalent; report any mismatch.</li>
+          <li><strong>Class 7:</strong> Use a transparent sender–receiver table and show each message and update.</li>
+          <li><strong>Class 8:</strong> Test whether feedback changes the receiver’s response on new garden combinations.</li>
+          <li><strong>Class 9:</strong> Give the signal to a new receiver and test immediate transfer separately from learning with feedback.</li>
+          <li><strong>Class 10:</strong> Read the signal visualization through labeled data and its nonvisual description.</li>
+          <li><strong>Class 11:</strong> Include a screen-reader route in the access review; test with assistive technology and human participants.</li>
+          <li><strong>Class 12:</strong> Compare the public claim with the trace, the access record, and the experiment’s limits.</li>
+        </ol>
+      </details>
+    </section>
+
     <section class="tool-card" aria-labelledby="class-plans-title">
       <h2 id="class-plans-title">Class-by-class teaching plans</h2>
       <p>Each class is planned for 90 minutes. Open a class for its preparation list, timed run of show, facilitator prompts, access checks, and student takeaway. The plans can be adapted for a longer meeting, a shorter workshop, or asynchronous participation.</p>
@@ -333,6 +390,44 @@
       <p>These projects keep their identities while sharing one classroom: decode the signal, make its purpose visible, test who can use it, and document what the evidence supports.</p>
     </section>
   </main>
+  <script>
+    (() => {
+      const stateControl = document.getElementById("garden-state");
+      const keyControl = document.getElementById("receiver-has-key");
+      const runButton = document.getElementById("run-agent-circuit");
+      const trace = document.getElementById("agent-circuit-trace");
+      const status = document.getElementById("agent-circuit-status");
+      if (!stateControl || !keyControl || !runButton || !trace || !status) return;
+
+      runButton.addEventListener("click", () => {
+        const dry = stateControl.value === "dry";
+        const state = dry ? "The garden plot is dry" : "The garden plot has enough water";
+        const signal = dry ? "N1" : "N2";
+        const intendedAction = dry ? "offer water" : "leave the plot as it is";
+        const receiverAction = keyControl.checked
+          ? intendedAction
+          : "cannot decode " + signal + " without a shared key";
+        const result = [
+          "Sender agent observed: " + state + ".",
+          "Signal packet: " + signal + " (discrete symbol).",
+          "Receiver agent response: " + receiverAction + ".",
+          "Screen-reader path: " + state + "; signal " + signal + "; intended meaning " + intendedAction + ".",
+          keyControl.checked
+            ? "Trial note: the receiver had the stated key, so this tests whether it can apply an explicit convention."
+            : "Trial note: without the key, the receiver reports that the symbol is unknown. No meaning is inferred from the symbol alone."
+        ];
+
+        trace.replaceChildren();
+        for (const line of result) {
+          const item = document.createElement("li");
+          item.textContent = line;
+          trace.appendChild(item);
+        }
+        status.textContent = "Trial complete. " + result.join(" ");
+      });
+    })();
+  </script>
+
   <footer><p>Accessible by Design · UMADA Garden Lab · Adekemi Sijuwade-Ukadike</p></footer>
 </body>
 </html>
