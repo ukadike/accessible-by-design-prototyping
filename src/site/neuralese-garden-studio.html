@@ -173,7 +173,7 @@
 }</code></pre>
       </details>
       <p><strong>About the screen-reader role:</strong> a screen reader is assistive technology, not usually an AI agent. Here it is a first-class reader in the circuit: it receives the same semantic text trace that a screen reader can speak or present through braille. The human participant can follow the signal without needing to interpret color, animation, or a visual diagram. We can later add a separate AI reader that is restricted to that accessible text and compare its interpretation with a human’s.</p>
-      <p><strong>Prototype boundary:</strong> this first interaction runs transparent local rules in the browser; it does not call an external AI model. A true live-model circuit can use separate sender, receiver, and checker agents with a secured server connection and a recorded trace. The OpenAI Agents SDK supports agent handoffs and workflow tracing for that next stage. <a href="https://openai.github.io/openai-agents-python/">Read the SDK overview</a>.</p>
+      <p><strong>Prototype boundary:</strong> this circuit runs transparent rules in the browser; it does not call an LLM or external service. The full classroom circuit can stay rules-based: separate sender, receiver, feedback, checker, and screen-reader-friendly output roles, each with visible conditions and state. As classes are added, each role can read the class schema, follow an explicit lookup table or update rule, and show which rule fired. The screen reader remains assistive technology reading the semantic trace, with a human participant in control.</p>
 
       <details>
         <summary>How the agent challenge grows through all 12 classes</summary>
