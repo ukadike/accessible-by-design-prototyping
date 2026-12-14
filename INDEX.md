@@ -25,6 +25,7 @@ A complete index of this repository's documentation, tooling, rule data, and exa
 
 - [docs/workshop-guide.md](docs/workshop-guide.md) — "Accessible by Design: Prototyping Meaning, Not Just Interfaces," the original workshop guide this toolkit grew out of
 - [CC Fest workshop page](https://ukadike.github.io/accessible-by-design-prototyping/access-agent-consent.html#garden-instructions) — live workshop page, anchored at the UMADA Garden activity
+- [The UMADA Garden Lab](https://ukadike.github.io/accessible-by-design-prototyping/neuralese-garden-studio.html) — 12-week Accessible by Design vibe coding studio for agent communication, UMADA, and garden prototyping
 
 ## Rule data (rules/)
 
