@@ -20,6 +20,7 @@ export default defineConfig({
         'pdf-check': site('pdf-check.html'),
         'p5-check': site('p5-check.html'),
         'access-agent-consent': site('access-agent-consent.html'),
+        'neuralese-garden-studio': site('neuralese-garden-studio.html'),
         about: site('about.html'),
       },
     },
