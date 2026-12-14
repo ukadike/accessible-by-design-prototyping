@@ -615,3 +615,33 @@ code, pre { font-family: "Courier Prime", "Courier New", monospace; }
 @media (max-width: 38rem) {
   .workshop-pagination .button-link { flex: 1 1 100%; text-align: center; }
 }
+
+
+/* Per-class access plans and shared, inspectable communication records */
+.workshop-access-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 1rem 1.5rem;
+}
+.workshop-access-grid section { border-top: 1px solid var(--line); padding-top: .75rem; }
+.workshop-access-grid h3 {
+  margin: 0 0 .5rem;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1.08rem;
+}
+.workshop-access-grid p { margin: 0; }
+.access-choice { border-left: 4px solid var(--ink); padding: .75rem 1rem; margin: 1rem 0 0; }
+.signal-contract { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+.signal-contract caption { text-align: left; font-weight: 700; margin-bottom: .5rem; }
+.signal-contract th, .signal-contract td {
+  text-align: left; vertical-align: top; border: 1px solid var(--line); padding: .65rem .75rem;
+}
+.signal-contract th { width: 11rem; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+.machine-record { border-top: 1px solid var(--line); padding-top: .75rem; }
+.machine-record summary { padding: .35rem 0; text-decoration: underline; text-underline-offset: .18em; }
+.machine-record pre { max-height: 25rem; overflow: auto; }
+.studio-access-status { border-left: 4px solid var(--ink); }
+@media (max-width: 38rem) {
+  .signal-contract th { width: 7.5rem; }
+  .signal-contract th, .signal-contract td { padding: .55rem; }
+}
