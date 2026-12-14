@@ -43,6 +43,10 @@ optional speech input/output, and a simulated action that requires approval of t
 Message delivery is simulated; no email is sent. The interpretation uses a fixed teaching example, not a language model.
 The page source is [src/site/access-agent-consent.html](src/site/access-agent-consent.html).
 
+## UMADA Garden Lab — 12-week studio
+
+The Accessible by Design site also hosts the [UMADA Garden Lab](https://ukadike.github.io/accessible-by-design-prototyping/neuralese-garden-studio.html), a beginner-friendly vibe coding classroom on decoding agent-to-agent communication. The garden is its design setting; P.O.U.R. and the Garden Schema Card guide each build from the first sketch. The studio links to the [UMADA Garden playground](https://ukadike.github.io/accessible-by-design-prototyping/access-agent-consent.html#garden-instructions) and to the [Omoluabi Neuralese research guide](https://ukadike.github.io/omoluabi/neuralese/teach/).
+
 ## What It Does
 
 - Audits public URLs
