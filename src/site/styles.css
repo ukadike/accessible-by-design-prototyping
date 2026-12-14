@@ -396,7 +396,7 @@ a {
 
 /* SSL visual language: paper, ink, evidence, and care. */
 body {
-  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
   background: var(--paper);
   color: var(--ink);
   line-height: 1.65;
@@ -405,7 +405,7 @@ body {
 }
 
 h1, h2 {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   color: var(--ink);
   line-height: 1.2;
   letter-spacing: -0.015em;
