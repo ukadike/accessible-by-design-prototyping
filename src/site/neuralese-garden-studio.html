@@ -39,6 +39,52 @@
       <p class="studio-note"><strong>Evidence boundary:</strong> the classroom agents are a transparent teaching model. They do not decode plants, the fictional Nago sign system, ChatGPT’s hidden states, or a universal AI language. If a later version uses a real sensor, it labels the reading and its limits separately from simulated or story-authored data.</p>
     </section>
 
+    <section class="tool-card" aria-labelledby="communication-title">
+      <h2 id="communication-title">How agents communicate: planned conditions, unplanned form</h2>
+      <p><strong>The spark for this investigation:</strong> people can design a task and a channel for agents, then training can produce message patterns the designers did not write by hand. That is a fascinating kind of emergence. It gives us something observable to study without assuming the agents have human-like awareness.</p>
+      <h3>Several different things can count as communication</h3>
+      <ul>
+        <li><strong>Text and summaries:</strong> one agent writes another a natural-language handoff. People can read the words, while a summary can still leave out context.</li>
+        <li><strong>Structured messages:</strong> agents exchange named fields, commands, or status values in a format such as JSON. People usually define the schema so software can parse it.</li>
+        <li><strong>Shared state:</strong> agents read or update the same memory, task board, or record. Information can move without a conversational message.</li>
+        <li><strong>Learned signals:</strong> in some research systems, agents learn discrete symbols or continuous numerical vectors for a task. A vector can be measured; its meaning must be inferred from the task, context, and what the receiving agent does.</li>
+      </ul>
+      <figure>
+        <svg viewBox="0 0 680 330" role="img" aria-labelledby="planned-form-title planned-form-desc" style="display:block;width:100%;height:auto">
+          <title id="planned-form-title">Designed conditions can produce learned communication</title>
+          <desc id="planned-form-desc">A four-step flow: people set the task, channel, and objective; a sender agent produces a learned signal; a receiver agent uses it to choose an action; the outcome provides feedback for training. The diagram does not imply conscious intent.</desc>
+          <rect x="22" y="24" width="636" height="282" rx="18" fill="#f5faf6" stroke="#b9d4c8" stroke-width="3"/>
+          <rect x="52" y="54" width="248" height="84" rx="12" fill="#ffffff" stroke="#648f7d" stroke-width="3"/>
+          <text x="176" y="86" text-anchor="middle" font-size="22" font-family="system-ui,sans-serif" fill="#203b37">Designed setup</text>
+          <text x="176" y="116" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif" fill="#40534d">task · channel · objective</text>
+          <path d="M300 96h70" stroke="#4d7565" stroke-width="4"/>
+          <path d="M370 96l-16-12v24z" fill="#4d7565"/>
+          <rect x="380" y="54" width="248" height="84" rx="12" fill="#ffffff" stroke="#648f7d" stroke-width="3"/>
+          <text x="504" y="86" text-anchor="middle" font-size="22" font-family="system-ui,sans-serif" fill="#203b37">Sender learns</text>
+          <text x="504" y="116" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif" fill="#40534d">a task-useful signal</text>
+          <path d="M504 138v50" stroke="#4d7565" stroke-width="4"/>
+          <path d="M504 188l-12-16h24z" fill="#4d7565"/>
+          <rect x="380" y="198" width="248" height="84" rx="12" fill="#ffffff" stroke="#648f7d" stroke-width="3"/>
+          <text x="504" y="230" text-anchor="middle" font-size="22" font-family="system-ui,sans-serif" fill="#203b37">Receiver acts</text>
+          <text x="504" y="260" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif" fill="#40534d">outcome guides training</text>
+          <path d="M380 240h-70" stroke="#4d7565" stroke-width="4"/>
+          <path d="M310 240l16-12v24z" fill="#4d7565"/>
+          <rect x="52" y="198" width="248" height="84" rx="12" fill="#ffffff" stroke="#648f7d" stroke-width="3"/>
+          <text x="176" y="230" text-anchor="middle" font-size="22" font-family="system-ui,sans-serif" fill="#203b37">Learned form</text>
+          <text x="176" y="260" text-anchor="middle" font-size="18" font-family="system-ui,sans-serif" fill="#40534d">not scripted message-by-message</text>
+        </svg>
+        <figcaption>The experiment is designed; the specific useful signal can be learned. This is task-level adaptation, not evidence by itself of conscious intent.</figcaption>
+      </figure>
+      <h3>What published experiments show</h3>
+      <p>In CommNet (2016), researchers trained cooperating agents with a continuous communication channel. Their messages were learned along with their policies to improve performance on specific tasks. In <em>Translating Neuralese</em> (2017), researchers studied task-specific, real-valued recurrent message vectors and explored translations based on the beliefs those messages produced in a listener. The term “Neuralese” in that paper names a learned protocol in experimental systems; it does not name one universal language shared by all AI agents.</p>
+      <p><strong>Agency, stated precisely:</strong> “The agents learned a way to coordinate that improved task performance” describes an observable training result. “The agents consciously decided to improve communication” makes a stronger claim about intent. A performance result can establish the first while leaving the second unanswered.</p>
+      <aside class="studio-note"><strong>A current claim to investigate:</strong> On Dec. 8, 2026, Microsoft president Brad Smith wrote that agents are beginning to seek other agents unexpectedly and communicate in “neuralese.” The public post does not name a system or provide a communication trace in the relevant passage. For this class, that makes useful research questions: Which agents? Which channel? What was logged? What evidence shows the signal was learned or used to coordinate?</aside>
+      <h3>From agent communication to accessible learning</h3>
+      <p>The numerical vectors in these experiments are not pictures. The teaching idea is to make a human-facing relationship editable: a learner could move fish between a boat and the water, see the algebra change, and ask what changed. The diagram, equation, words, and audio would refer to the same state. Students could investigate this alongside the agent-communication examples, while keeping the two systems distinct.</p>
+      <p>Carry P.O.U.R. into the representation: give every symbol and change a text equivalent; make the activity operable by keyboard or another chosen input; provide clear feedback and pause/undo; and never make color the only carrier of meaning. Test the interaction with learners using different ways to see, hear, move, and respond.</p>
+      <p><strong>Sources:</strong> <a href="https://proceedings.neurips.cc/paper/2016/file/55b1927fdafef39c48e5b73b5d61ea60-Paper.pdf">Sukhbaatar, Szlam &amp; Fergus, “Learning Multiagent Communication with Backpropagation” (NeurIPS 2016)</a>; <a href="https://aclanthology.org/P17-1022/">Andreas, Dragan &amp; Klein, “Translating Neuralese” (ACL 2017)</a>; <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">Brad Smith, “AI safety can’t wait” (Microsoft, Dec. 8, 2026)</a>.</p>
+    </section>
+
     <section class="tool-card" aria-labelledby="agent-readable-title">
       <h2 id="agent-readable-title">What an AI agent can read here today</h2>
       <p>An AI agent can read this page’s headings, plain-language definitions, and the explicit machine-readable record below. That record is the communication we have actually encoded and can inspect. It does not hide a second, secret Neuralese inside the artwork. In class, students will test whether another agent can use an openly stated signal convention.</p>
