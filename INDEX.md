@@ -11,6 +11,8 @@ A complete index of this repository's documentation, tooling, rule data, and exa
 
 ## Principles & methodology (docs/)
 
+- [Neuralese: Encoded Intelligence Across Five Knowledge Traditions](https://github.com/ukadike/Small-Systems-Lab/blob/main/docs/research/2026-12-15-neuralese-five-foundations.md) — Small Systems Lab research position integrating multimodal accessibility and WCAG 2+ into experimental machine-signal translation.
+
 - [docs/audit-methodology.md](docs/audit-methodology.md) — how an audit runs, adapter → scan → normalization → WCAG 2+ layer → summary → reporting
 - [docs/wcag-2-plus-framework.md](docs/wcag-2-plus-framework.md) — the WCAG 2+ extension layer this project adds on top of WCAG 2.2, and where the underlying rule files live
 - [docs/human-review-guide.md](docs/human-review-guide.md) — how to run the manual-review prompts that automated checks can't cover
